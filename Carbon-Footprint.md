@@ -1,1 +1,12 @@
-hi
+### Name- Avinash .Chavan 
+### Roll no. – F-22 
+### Group No- F-02
+****
+We can reduce individual carbon footprint by various ways. Some of them are –
+* 1.Reducing travelling by car or personal vehicles and also using public transport systems like bus, trains and also carpool to reduce overall carbon emissions.
+* 2.Flying less- Not travelling by flights when unnecessary also helps to reduce carbon emissions.
+* 3.Shopping Sustainably- Buying reusable bags and materials, and buying quality products that last very long instead of cheap use and throw items.
+* 4.Replacing electrical appliances and bulbs when needed and recycling waste materials instead of dumping them at landfills can help in a major way to reduce carbon footprints.
+|![](https://github.com/F-Division-2021-22/F2-Repository/blob/main/Avinash.png)|
+|----|
+****
